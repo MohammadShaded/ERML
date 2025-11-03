@@ -10,6 +10,7 @@ describe("tests for ERMLParser", () => {
   it("should parse code correctly", () => {
     const code = `ENTITY Employee {
       PRIMARY "SSN",
+      UNIQUE "email",
       SIMPLE "salary",
       SIMPLE "DoB",
       DERIVED "age",

@@ -36,6 +36,7 @@ describe("tests for parseAttributes", () => {
   it("should parse valid tokens", () => {
     const tokens = tokenize(`ENTITY Bar {
       PRIMARY "SSN",
+      UNIQUE "email",
       SIMPLE "salary",
       SIMPLE "DoB",
       DERIVED "age",
