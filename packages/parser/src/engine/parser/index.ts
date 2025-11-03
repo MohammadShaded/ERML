@@ -121,8 +121,8 @@ function parseAttributes(
               API.PRIMARY,
               API.PARTIAL,
               API.DERIVED,
-              API.MULTIVALUED,
               API.UNIQUE,
+              API.MULTIVALUED,
             ] as const
           )[matchedIndex])
       ),
