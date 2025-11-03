@@ -158,6 +158,10 @@ Array [
     "type": "primary",
   },
   Object {
+    "name": "email",
+    "type": "unique",
+  },
+  Object {
     "name": "salary",
     "type": "simple",
   },
