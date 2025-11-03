@@ -70,6 +70,7 @@ export function mapASTIntoDiagramSchema(AST: ERMLParser.AST) {
     simple: "ellipse",
     atomic: "ellipse",
     primary: "ellipse",
+    unique: "ellipse",
     partial: "ellipse",
     composite: "ellipse",
     derived: "ellipse dashed",
@@ -126,7 +127,7 @@ export function mapASTIntoDiagramSchema(AST: ERMLParser.AST) {
         id,
         type: nodeShapeMapper[attribute.type],
         text: attribute.name,
-        textUnderlined: attribute.type === ERMLParser.API.PRIMARY,
+        textUnderlined: attribute.type === ERMLParser.API.PRIMARY || attribute.type === ERMLParser.API.UNIQUE,
         textDashed: attribute.type === ERMLParser.API.PARTIAL,
       })
 

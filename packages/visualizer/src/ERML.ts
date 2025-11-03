@@ -46,6 +46,7 @@ export const lang: languages.IMonarchLanguage = {
     "SIMPLE",
     "ATOMIC",
     "PRIMARY",
+    "UNIQUE",
     "DERIVED",
     "MULTIVALUED",
     "COMPOSITE",
