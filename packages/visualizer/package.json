@@ -10,7 +10,7 @@
     "url": "https://github.com/obadakhalili/ERML/tree/main/packages/visualizer"
   },
   "scripts": {
-    "dev": "vite --host --port 8080",
+    "dev": "vite --host --port 8085",
     "dev:force": "yarn dev --force",
     "format": "yarn run prettier --ignore-path ../../.gitignore --write .",
     "lint": "eslint --ext js,ts,jsx,tsx --ignore-path ../../.gitignore src",
